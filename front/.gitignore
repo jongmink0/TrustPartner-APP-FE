@@ -79,5 +79,9 @@ yarn-error.log
 .env
 .env.*
 
+# Firebase configuration (keep local and supply securely in CI)
+/android/app/google-services.json
+/ios/GoogleService-Info.plist
+
 # Android signing
 *.jks
